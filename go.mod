@@ -225,7 +225,7 @@ replace github.com/nats-io/nats-server/v2 => github.com/nats-io/nats-server/v2 v
 
 replace github.com/rabbitmq/amqp091-go => github.com/rabbitmq/amqp091-go v1.15.0
 
-replace github.com/ulikunitz/xz => github.com/ulikunitz/xz v0.5.17
+replace github.com/ulikunitz/xz => github.com/ulikunitz/xz v0.5.18
 
 replace github.com/yuin/goldmark => github.com/yuin/goldmark v1.8.7
 
