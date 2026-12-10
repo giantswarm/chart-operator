@@ -1,6 +1,6 @@
 version: 2.1
 orbs:
-  architect: giantswarm/architect@10.19.0
+  architect: giantswarm/architect@10.20.0
 
 workflows:
   build:
