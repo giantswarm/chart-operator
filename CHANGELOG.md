@@ -7,8 +7,15 @@ and this project's packages adheres to [Semantic Versioning](http://semver.org/s
 
 ## [Unreleased]
 
+## [4.2.3] - 2026-11-27
+
+### Changed
+
+- Push the image to Aliyun from the in-China runner (`split-china-push` and `sync-china-registry`), so a hanging Aliyun push can no longer block the chart publish (as happened to app-operator v7.7.0).
+
 ### Fixed
 
+- Use the elevated Helm client for an app operator chart outside the `giantswarm` namespace only when app-operator resolved it from `control-plane-catalog` (or `control-plane-test-catalog` for the test URL) in the `default` or `giantswarm` namespace, read from the `app-operator.giantswarm.io/catalog` and `app-operator.giantswarm.io/catalog-namespace` annotations. The tarball URL alone let a tenant-owned Catalog that points at the control-plane app-operator tarball get cluster-admin installs. Requires an app-operator release that sets these annotations on the management cluster first; Charts without them get the restricted client.
 - Fix ARM64 images.
 - Skip `basic-integration-test` on `main` and `master`, where the push jobs that write `.build_version` do not run. It failed on every push to `main` and left the release commit with a red status.
 
@@ -718,7 +725,8 @@ We check progress in the next reconciliation loop. ([#362](https://github.com/gi
 - Separate podsecuritypolicy.
 - Security context in deployment spec with non-root user.
 
-[Unreleased]: https://github.com/giantswarm/chart-operator/compare/v4.2.2...HEAD
+[Unreleased]: https://github.com/giantswarm/chart-operator/compare/v4.2.3...HEAD
+[4.2.3]: https://github.com/giantswarm/chart-operator/compare/v4.2.2...v4.2.3
 [4.2.2]: https://github.com/giantswarm/chart-operator/compare/v4.2.1...v4.2.2
 [4.2.1]: https://github.com/giantswarm/chart-operator/compare/v4.2.0...v4.2.1
 [4.2.0]: https://github.com/giantswarm/chart-operator/compare/v4.1.2...v4.2.0
