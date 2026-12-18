@@ -2,11 +2,11 @@ module github.com/giantswarm/chart-operator/v4
 
 go 1.26.0
 
-toolchain go1.27.3
+toolchain go1.27.5
 
 require (
 	github.com/giantswarm/apiextensions-application v0.6.2
-	github.com/giantswarm/appcatalog v1.1.0
+	github.com/giantswarm/appcatalog v1.1.1
 	github.com/giantswarm/backoff v1.0.1
 	github.com/giantswarm/exporterkit v1.3.0
 	github.com/giantswarm/helmclient/v4 v4.12.9
@@ -21,7 +21,7 @@ require (
 	github.com/google/go-cmp v0.7.0
 	github.com/imdario/mergo v0.3.16
 	github.com/prometheus/client_golang v1.25.0
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/viper v1.21.0
 	helm.sh/helm/v3 v3.20.2
 	k8s.io/api v0.35.3
@@ -110,7 +110,7 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/jmoiron/sqlx v1.4.0 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
-	github.com/klauspost/compress v1.20.1 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/lann/builder v0.0.0-20180802200727-47ae307949d0 // indirect
 	github.com/lann/ps v0.0.0-20150810152359-62de8c46ede0 // indirect
 	github.com/lib/pq v1.10.9 // indirect
@@ -211,29 +211,29 @@ replace (
 	github.com/gin-gonic/gin v1.4.0 => github.com/gin-gonic/gin v1.9.0
 	github.com/imdario/mergo => github.com/imdario/mergo v0.3.13
 	golang.org/x/net => golang.org/x/net v0.62.0
-	google.golang.org/grpc => google.golang.org/grpc v1.85.0
+	google.golang.org/grpc => google.golang.org/grpc v1.85.1
 )
 
 replace google.golang.org/protobuf v1.32.0 => google.golang.org/protobuf v1.33.0
 
-replace github.com/klauspost/compress => github.com/klauspost/compress v1.20.3
+replace github.com/klauspost/compress => github.com/klauspost/compress v1.20.5
 
 replace github.com/moby/spdystream => github.com/moby/spdystream v0.5.1
 
-replace github.com/moby/sys/user => github.com/moby/sys/user v0.4.1
+replace github.com/moby/sys/user => github.com/moby/sys/user v0.5.1
 
-replace github.com/nats-io/nats-server/v2 => github.com/nats-io/nats-server/v2 v2.15.1
+replace github.com/nats-io/nats-server/v2 => github.com/nats-io/nats-server/v2 v2.15.4
 
-replace github.com/rabbitmq/amqp091-go => github.com/rabbitmq/amqp091-go v1.15.0
+replace github.com/rabbitmq/amqp091-go => github.com/rabbitmq/amqp091-go v1.17.0
 
-replace github.com/ulikunitz/xz => github.com/ulikunitz/xz v0.5.17
+replace github.com/ulikunitz/xz => github.com/ulikunitz/xz v0.5.18
 
-replace github.com/yuin/goldmark => github.com/yuin/goldmark v1.8.6
+replace github.com/yuin/goldmark => github.com/yuin/goldmark v1.8.7
 
 replace filippo.io/edwards25519 => filippo.io/edwards25519 v1.2.0
 
 replace github.com/cilium/ebpf => github.com/cilium/ebpf v0.22.0
 
-replace github.com/distribution/distribution/v3 => github.com/distribution/distribution/v3 v3.1.2
+replace github.com/distribution/distribution/v3 => github.com/distribution/distribution/v3 v3.1.4
 
 replace github.com/golang-jwt/jwt/v4 => github.com/golang-jwt/jwt/v4 v4.5.2
