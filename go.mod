@@ -21,7 +21,7 @@ require (
 	github.com/google/go-cmp v0.7.0
 	github.com/imdario/mergo v0.3.16
 	github.com/prometheus/client_golang v1.25.0
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/viper v1.21.0
 	helm.sh/helm/v3 v3.22.2
 	k8s.io/api v0.37.1
@@ -220,7 +220,7 @@ replace github.com/moby/spdystream => github.com/moby/spdystream v0.5.1
 
 replace github.com/moby/sys/user => github.com/moby/sys/user v0.5.1
 
-replace github.com/nats-io/nats-server/v2 => github.com/nats-io/nats-server/v2 v2.15.3
+replace github.com/nats-io/nats-server/v2 => github.com/nats-io/nats-server/v2 v2.15.4
 
 replace github.com/rabbitmq/amqp091-go => github.com/rabbitmq/amqp091-go v1.17.0
 
